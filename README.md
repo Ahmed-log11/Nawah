@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="docs/images/banner.png" alt="Nawah" width="720">
+<p align="left">
+  <img src="docs/images/banner.png" alt="Nawah" width="580">
 </p>
 
 <h1 align="center">Nawah · نواة</h1>
